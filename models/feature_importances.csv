@@ -1,0 +1,11 @@
+feature,importance
+numeric__X_res,0.1823078965656051
+numeric__Weight_kg,0.15853889434718377
+numeric__Y_res,0.11337841906210176
+numeric__Storage_GB,0.09409143454186478
+categorical__TypeName_Notebook,0.09404650981429667
+numeric__Storage_log,0.05916685262006458
+categorical__Storage_Type_HDD,0.03929764831399318
+categorical__Storage_Type_SSD,0.027923545893004255
+numeric__Inches,0.022830865437491712
+numeric__Ram_GB,0.02220850667336084
